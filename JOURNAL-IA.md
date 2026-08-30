@@ -1,0 +1,1 @@
+La remarque la plus pertinente est la n°2 (ID de navigation invalide non géré), car elle touche directement au TODO 1 et à la robustesse de l'argument de route. La moins pertinente est la n°1 (routes typées), car elle propose une architecture plus avancée hors périmètre du jour — le TP se concentre sur le NavHost basique avec argument String.
